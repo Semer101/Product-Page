@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Product Page</title>
+</head>
+<body>
+    <header>
+    <h1>SkinCare</h1>
+    <button class="cart">🛒 My Cart</button>
+  </header>
+
+  <main class="main">
+    <section class="item-gallery">
+      <img id="mainImage" class="main-img" src="images/alexandra-tran-jNPVlv8USYA-unsplash.jpg" alt="Fre Body Glow Set">
+      <div class="thumbnails">
+        <img src="images/fre1.jpg" class="active" onclick="changeImage(this)">
+        <img src="images/alexandra-tran-jNPVlv8USYA-unsplash.jpg" onclick="changeImage(this)">
+        <img src="images/fre3.jpg" onclick="changeImage(this)">
+      </div>
+    </section>
+    <section class="item-info">
+      <h2>Fre Body Glow Set</h2>
+      <span class="brand">by Fre</span>
+      <p class="price">$39.99</p>
+      <p class="description">
+        Unleash your natural radiance with the Fre Body Glow Set. 
+        This 3-step body care routine includes a cleanser, scrub, and illuminating oil that work together to soften,
+        brighten, and hydrate your skin. 
+        Infused with antioxidants and jojoba oil, it’s your go-to ritual for silky, glowing skin all day long.
+      </p>
+      <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 SkinCare. All rights reserved.
+  </footer>
+    <script >
+        let cartCount = 0;
+
+        function addToCart(){
+        cartCount++;
+        document.querySelector('.cart').textContent = `🛒 Cart (${cartCount})`;
+        alert("🛍️ Added to your cart!");
+        }
+
+        function changeImage(element){
+        document.getElementById('mainImage').src = element.src;
+        document.querySelectorAll('.thumbnails img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+        }
+    </script>    
+</body>
+</html>

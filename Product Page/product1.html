@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Product Page</title>
+</head>
+<body>
+    <header>
+    <h1>SkinCare</h1>
+    <button class="cart">🛒 My Cart</button>
+  </header>
+
+  <main class="main">
+    <section class="item-gallery">
+      <img id="mainImage" class="main-img" src="images/valeriia-miller-_42NKYROG7g-unsplash.jpg" alt="The Ordinary Skin Products">
+      <div class="thumbnails">
+        <img src="images/ordinary1.jpg" class="active" onclick="changeImage(this)">
+        <img src="images/valeriia-miller-_42NKYROG7g-unsplash.jpg" onclick="changeImage(this)">
+        <img src="images/ordinary3.jpg" onclick="changeImage(this)">
+      </div>
+    </section>
+    <section class="item-info">
+      <h2>The Ordinary Skin</h2>
+      <span class="brand">by The Ordinary</span>
+      <p class="price">$59.99</p>
+      <p class="description">
+        Restore your skin’s natural glow with The Ordinary Skin formula — a 
+        lightweight serum that balances hydration and evens out tone. 
+        Enriched with niacinamide and hyaluronic acid, it minimizes pores, smooths texture, 
+        and leaves your skin refreshed and radiant. 
+        Ideal for all skin types, especially dull or dehydrated skin.
+      </p>
+      <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 SkinCare. All rights reserved.
+  </footer>
+    <script >
+        let cartCount = 0;
+
+        function addToCart(){
+        cartCount++;
+        document.querySelector('.cart').textContent = `🛒 Cart (${cartCount})`;
+        alert("🛍️ Added to your cart!");
+        }
+
+        function changeImage(element){
+        document.getElementById('mainImage').src = element.src;
+        document.querySelectorAll('.thumbnails img').forEach(img => img.classList.remove('active'));
+        element.classList.add('active');
+        }
+    </script>    
+</body>
+</html>

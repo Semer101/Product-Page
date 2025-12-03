@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SkinCare</title>
+</head>
+<body>
+  <header>
+    <h1>SkinCare</h1>
+    <button class="cart">🛒 My Cart</button>
+  </header>
+
+  <main>
+    <div class="container">
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/valeriia-miller-_42NKYROG7g-unsplash.jpg" alt="The Ordinary Skin Products">
+            </section>
+            <section class="product-info">
+            <h2><a href="product1.html">The Ordinary Skin</a></h2>
+            <span class="brand">by The Ordinary</span>
+            <p class="price">$59.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/dhaya-eddine-bentaleb-P9F7bJuy388-unsplash.jpg" alt="Gommage Scrub">
+            </section>
+            <section class="product-info">
+            <h2><a href="product2.html">Gommage Scrub</a></h2>
+            <span class="brand">by Yves Rocher </span>
+            <p class="price">$11.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/lumin-1mp7rF7_j2I-unsplash.jpg" alt="Lumin Skin Repair Products">
+            </section>
+            <section class="product-info">
+            <h2><a href="product3.html">Lumin Skin Repair</a></h2>
+            <span class="brand">by Lumin</span>
+            <p class="price">$89.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+    </div>
+    <div class="container">
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/mariia-shalabaieva-EHOYpsqFBTk-unsplash.jpg" alt="Rare Skin Repair Products">
+            </section>
+            <section class="product-info">
+            <h2><a href="product4.html">Rare Skin Repair</a></h2>
+            <span class="brand">by Rare</span>
+            <p class="price">$35.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/mathilde-langevin-p3O5f4u95Lo-unsplash.jpg" alt="Necessaire Body Lotion">
+            </section>
+            <section class="product-info">
+            <h2><a href="product5.html">Necessaire Body Lotion</a></h2>
+            <span class="brand">by Necessaire</span>
+            <p class="price">$21.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+        <div class="product">
+            <section class="product-gallery">
+            <img id="productImage" src="images/alexandra-tran-jNPVlv8USYA-unsplash.jpg" alt="Fre Body Glow Set">
+            </section>
+            <section class="product-info">
+            <h2><a href="product6.html">Fre Body Glow Set</a></h2>
+            <span class="brand">by Fre</span>
+            <p class="price">$39.99</p>
+            <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+            </section>
+        </div>
+    </div>
+  </main>
+
+  <section class="about-us-details">
+    <h3>About Us</h3>
+    <p>
+      SkinCare provides hydrating and restoring creams that nourish and protect the skin’s natural barrier. 
+      Developed with dermatologists, collaborating with top industry names we present you with ceramides and hyaluronic acid to lock in moisture.
+      Suitable for face and body, gentle enough for daily use.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 SkinCare. All rights reserved.
+  </footer>
+    <script >
+         let cartCount = 0;
+
+        function addToCart(){
+        cartCount++;
+        document.querySelector('.cart').textContent = `🛒 Cart (${cartCount})`;
+        alert("🛍️ Added to your cart!");
+        }
+    </script>    
+</body>
+</html>
